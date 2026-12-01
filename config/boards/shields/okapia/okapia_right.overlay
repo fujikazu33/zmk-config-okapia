@@ -13,13 +13,23 @@
         zephyr,display = &oled;
     };
 
+    macros {
+        zoom_in_macro: zoom_in_macro {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <10>;
+            bindings = <&kp LG(EQUAL)>, <&kp LG(LS(SEMI))>;
+        };
+    };
+
     input_processors {
         zip_zoom_mapper: zip_zoom_mapper {
             compatible = "zmk,input-processor-zoom";
             #input-processor-cells = <0>;
             event-code = <INPUT_REL_MISC>;
             sensitivity = <5>;
-            bindings = <&kp LG(MINUS)>, <&kp LG(PLUS)>;
+            bindings = <&kp LG(MINUS)>, <&zoom_in_macro>;
             track-remainders;
         };
 
