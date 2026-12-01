@@ -1,3 +1,4 @@
+
 manifest:
   version: 1.2
 
@@ -10,7 +11,7 @@ manifest:
       url-base: https://github.com/cormoran
     - name: englmaxi
       url-base: https://github.com/englmaxi
-   - name: beekeeb
+    - name: beekeeb
       url-base: https://github.com/beekeeb
 
   projects:
@@ -43,7 +44,6 @@ manifest:
           - openthread
           - edtt
           - trusted-firmware-m
-    - name: zmk-driver-pmw3610-with-custom-studio-rpc
     - name: zmk-module-ble-management
     - name: zmk-module-battery-history
     - name: zmk-module-settings-rpc
