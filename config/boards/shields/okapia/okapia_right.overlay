@@ -18,8 +18,8 @@
             compatible = "zmk,input-processor-zoom";
             #input-processor-cells = <0>;
             event-code = <INPUT_REL_MISC>;
-            sensitivity = <10>;
-            bindings = <&kp LG(MINUS)>, <&kp LG(EQUAL)>;
+            sensitivity = <5>;
+            bindings = <&kp LG(MINUS)>, <&kp LG(PLUS)>;
             track-remainders;
         };
 
