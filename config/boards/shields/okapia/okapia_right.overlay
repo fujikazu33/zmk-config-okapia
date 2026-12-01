@@ -4,6 +4,7 @@
 #include <zephyr/dt-bindings/input/input-event-codes.h>
 #include <physical_layouts.dtsi>
 #include "okapia.dtsi"
+#include <dt-bindings/zmk/keys.h>
 
 / {
     chosen {
@@ -12,14 +13,23 @@
         zephyr,display = &oled;
     };
 
+    input_processors {
+        zip_zoom_mapper: zip_zoom_mapper {
+            compatible = "zmk,input-processor-zoom";
+            #input-processor-cells = <0>;
+            event-code = <INPUT_REL_MISC>;
+            sensitivity = <10>;
+            bindings = <&kp LG(MINUS)>, <&kp LG(EQUAL)>;
+            track-remainders;
+        };
+    };
+
     trackpad_listener: trackpad_listener {
         compatible = "zmk,input-listener";
         status = "okay";
         device = <&tps43>;
         input-processors = <&zip_xy_transform INPUT_TRANSFORM_XY_SWAP>,
                            <&zip_zoom_mapper>,
-                           <&is_touching_processor>,
-                           <&swipe_button_mapper>,
                            <&mouse_runtime_input_processor>;
 
         scroll {
