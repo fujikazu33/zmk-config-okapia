@@ -19,7 +19,7 @@
             #binding-cells = <0>;
             wait-ms = <10>;
             tap-ms = <10>;
-            bindings = <&kp LG(EQUAL)>, <&kp LG(LS(SEMI))>;
+            bindings = <&kp LG(EQUAL)>, <&kp LG(KP_PLUS)>;
         };
     };
 
