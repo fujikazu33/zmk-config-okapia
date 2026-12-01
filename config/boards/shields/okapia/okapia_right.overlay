@@ -45,18 +45,16 @@
 
     trackpad_listener: trackpad_listener {
         compatible = "zmk,input-listener";
-        status = "okay";
-        device = <&tps43>;
-        input-processors = <&zip_xy_transform INPUT_TRANSFORM_XY_SWAP>,
-                           <&zip_zoom_mapper>,
-                           <&mouse_runtime_input_processor>;
-
-        scroll {
-            layers = <5>;
-            input-processors = <&zip_xy_transform (INPUT_TRANSFORM_XY_SWAP | INPUT_TRANSFORM_X_INVERT)>,
-                               <&zip_xy_scaler 1 40>,
-                               <&zip_xy_to_scroll_mapper>,
-                               <&scroll_runtime_input_processor>;
+        status = "disabled";
+        device = <&trackpad_split>;
+        input-processors = <&zip_xy_scaler 100 100>, <&zip_scroll_scaler 1 20>, <&zip_zoom_mapper>, <&is_touching_processor>, <&swipe_button_mapper>;
+        scroller {
+            layers = <1 2>;
+            input-processors = <
+                &zip_xy_to_scroll_mapper
+                &zip_scroll_scaler 1 20
+                &zip_scroll_transform INPUT_TRANSFORM_X_INVERT
+            >;
         };
     };
 };
