@@ -34,7 +34,7 @@
 
         swipe_button_mapper: swipe_button_mapper {
             compatible = "zmk,input-processor-behaviors";
-            #input-processor-cells = <0>;
+    #input-processor-cells = <0>;
             codes = <INPUT_BTN_3 INPUT_BTN_4>;
             bindings = <&kp LG(LBKT) &kp LG(RBKT)>;
         };
@@ -132,7 +132,7 @@
         press-and-hold-time = <500>;
         two-finger-tap;
         three-finger-swipe;
-        three-finger-swipe-threshold-percent = <18>;
+        three-finger-swipe-threshold-percent = <5>;
 
         scroll;
         natural-scroll-x;
