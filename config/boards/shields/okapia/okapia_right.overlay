@@ -33,12 +33,12 @@
         };
 
         swipe_button_mapper: swipe_button_mapper {
-            compatible = "zmk,input-processor-behaviors";
-            #input-processor-cells = <0>;
-            codes = <INPUT_BTN_NORTH INPUT_BTN_EAST INPUT_BTN_SOUTH INPUT_BTN_WEST>;
-            /* 上(NORTH)=等倍, 右(EAST)=戻る, 下(SOUTH)=なし, 左(WEST)=進む */
-            bindings = <&kp LG(N0)>, <&kp LG(RBKT)>, <&none>, <&kp LG(LBKT)>;
-        };
+    compatible = "zmk,input-processor-behaviors";
+    #input-processor-cells = <0>;
+    codes = <INPUT_BTN_3 INPUT_BTN_4>;
+    /* 3本指スワイプ左右に合わせて 戻る / 進む を割り当て */
+    bindings = <&kp LG(RBKT)>, <&kp LG(LBKT)>;
+};
 
         three_finger_tap_mapper: three_finger_tap_mapper {
             compatible = "zmk,input-processor-behaviors";
