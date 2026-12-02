@@ -134,8 +134,10 @@
         press-and-hold-time = <500>;
         two-finger-tap;
         three-finger-swipe;
+        three-finger-swipe-invert-x;
         three-finger-swipe-threshold-percent = <4>;
 
+        zoom;
         scroll;
         natural-scroll-x;
         natural-scroll-y;
