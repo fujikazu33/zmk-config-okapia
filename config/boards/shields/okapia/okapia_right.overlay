@@ -46,13 +46,16 @@
         device = <&tps43>;
         input-processors = <&swipe_button_mapper>,
                            <&zip_xy_scaler 100 100>,
-                           <&zip_scroll_scaler 1 6>;
+                           <&zip_scroll_scaler 30 1>;
+                           <&zip_zoom_mapper>,
+                           <&is_touching_processor>,
+                           <&swipe_button_mapper>;
 
         scroller {
             layers = <1 2>;
             input-processors = <
                 &zip_xy_to_scroll_mapper
-                &zip_scroll_scaler 1 20
+                &zip_scroll_scaler 30 1
                 &zip_scroll_transform INPUT_TRANSFORM_X_INVERT
             >;
         };
