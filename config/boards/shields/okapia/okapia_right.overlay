@@ -19,7 +19,7 @@
             compatible = "zmk,input-processor-zoom";
             #input-processor-cells = <0>;
             event-code = <INPUT_REL_MISC>;
-            sensitivity = <2>;
+            sensitivity = <8>;
             bindings = <&kp LG(MINUS)>, <&kp LG(KP_PLUS)>;
             track-remainders;
         };
@@ -37,7 +37,7 @@
             #input-processor-cells = <0>;
             codes = <INPUT_BTN_NORTH INPUT_BTN_EAST INPUT_BTN_SOUTH INPUT_BTN_WEST>;
             /* 上(NORTH)=等倍, 右(EAST)=進む, 下(SOUTH)=なし, 左(WEST)=戻る */
-            bindings = <&kp LG(N0)>, <&kp LG(LBKT)>, <&none>, <&kp LG(AT)>;
+            bindings = <&kp LG(N0)>, <&kp LG(N8)>, <&none>, <&kp LG(N9)>;
         };
     };
 
@@ -132,7 +132,7 @@
         
         sensitivity = <100>;           /* 100% = normal state */
         scroll-sensitivity = <50>;     /* 50% = normal state */
-        zoom-sensitivity = <50>;       /* 50% = normal state */
+        zoom-sensitivity = <30>;       /* 50% = normal state */
 
         filter-settings=<0x0B>;        /* See filter description in `available settings` */
         // filter-dynamic-bottom=<7>;     /* Dynamic filter bottom beta (optional) */
