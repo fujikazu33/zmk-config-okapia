@@ -157,10 +157,10 @@
         press-and-hold;
         swipes;
         three-finger-swipe;
-        //three-finger-swipe-throttle-ms=<30>;
+        three-finger-swipe-throttle-ms=<30>;
         zoom;
 
-        //switch-xy;
+        switch-xy;
         //invert-scroll-y;
     };
 };
