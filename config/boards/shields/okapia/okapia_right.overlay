@@ -55,7 +55,7 @@
             input-processors = <
                 &zip_xy_to_scroll_mapper
                 &zip_scroll_scaler 30 1
-                &zip_scroll_transform INPUT_TRANSFORM_X_INVERT
+                //&zip_scroll_transform INPUT_TRANSFORM_X_INVERT
             >;
         };
     };
@@ -160,8 +160,8 @@
         three-finger-swipe-throttle-ms=<30>;
         zoom;
 
-        switch-xy;
-        invert-scroll-y;
+        //switch-xy;
+        //invert-scroll-y;
     };
 };
 
