@@ -1,3 +1,4 @@
+#include <behaviors.dtsi>
 #include <dt-bindings/zmk/matrix_transform.h>
 #include <input/processors.dtsi>
 #include <dt-bindings/zmk/input_transform.h>
@@ -13,8 +14,6 @@
         zephyr,display = &oled;
     };
 
-
-
     input_processors {
         zip_zoom_mapper: zip_zoom_mapper {
             compatible = "zmk,input-processor-zoom";
@@ -25,15 +24,14 @@
             track-remainders;
         };
 
-        is_touching_processor:is_touching_processor {
+        is_touching_processor: is_touching_processor {
             compatible = "zmk,input-processor-behaviors";
             #input-processor-cells = <0>;
 
-            codes = <INPUT_BTN_TOUCH>;      // watch for the 'touch' pseudo button
-            bindings  = <&mo 4>;            // Activate Layer 4 while held &mo 4
+            codes = <INPUT_BTN_TOUCH>;
+            bindings = <&mo 4>;
         };
 
-       input_processors {
         swipe_button_mapper: swipe_button_mapper {
             compatible = "zmk,input-processor-behaviors";
             #input-processor-cells = <0>;
@@ -42,7 +40,7 @@
         };
     };
 
-  trackpad_listener: trackpad_listener {
+    trackpad_listener: trackpad_listener {
         compatible = "zmk,input-listener";
         status = "okay";
         device = <&tps43>;
@@ -146,7 +144,6 @@
 
         switch-xy;
     };
-
 };
 
 &i2c0 {
