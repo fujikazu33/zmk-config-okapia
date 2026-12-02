@@ -36,7 +36,8 @@
             compatible = "zmk,input-processor-behaviors";
             #input-processor-cells = <0>;
             codes = <INPUT_BTN_NORTH INPUT_BTN_EAST INPUT_BTN_SOUTH INPUT_BTN_WEST>;
-            bindings = <&kp LG(N0)>, <&kp LG(LBKT)>, <&none>, <&kp LG(RBKT)>;
+            /* 上(NORTH)=等倍, 右(EAST)=進む, 下(SOUTH)=なし, 左(WEST)=戻る */
+            bindings = <&kp LG(N0)>, <&kp LG(RBKT)>, <&none>, <&kp LG(LBKT)>;
         };
     };
 
@@ -156,7 +157,7 @@
         press-and-hold;
         swipes;
         three-finger-swipe;
-        // three-finger-swipe-throttle-ms=<300>;
+        three-finger-swipe-throttle-ms=<30>;
         zoom;
 
         switch-xy;
