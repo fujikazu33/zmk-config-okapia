@@ -11,8 +11,8 @@ manifest:
       url-base: https://github.com/cormoran
     - name: englmaxi
       url-base: https://github.com/englmaxi
-    - name: finestedm
-      url-base: https://github.com/finestedm
+    - name: kureyakey
+      url-base: https://github.com/kureyakey
     - name: beekeeb
       url-base: https://github.com/beekeeb
 
@@ -63,8 +63,8 @@ manifest:
       remote: englmaxi
       revision: main
     - name: zmk-driver-azoteq-iqs5xx
-      remote: finestedm
-      revision: agent/alliecat-three-finger
+      remote: kureyakey
+      revision: main
     - name: zmk-input-zoom
       remote: beekeeb
       revision: main
