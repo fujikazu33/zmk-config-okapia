@@ -137,7 +137,6 @@
         three-finger-swipe-invert-x;
         three-finger-swipe-threshold-percent = <4>;
 
-        zoom;
         scroll;
         natural-scroll-x;
         natural-scroll-y;
