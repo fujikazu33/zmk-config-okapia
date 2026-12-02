@@ -125,7 +125,6 @@
         compatible = "azoteq,tps43";
         reg = <0x74>;
         status = "okay";
-        reset-gpios = <&gpio1 14 GPIO_ACTIVE_LOW>;
         rdy-gpios = <&gpio1 15 GPIO_ACTIVE_HIGH>;
 
         enable-power-management;
