@@ -46,7 +46,7 @@
         device = <&tps43>;
         input-processors = <&swipe_button_mapper>,
                            <&zip_xy_scaler 100 100>,
-                           <&zip_scroll_scaler 1 20>;
+                           <&zip_scroll_scaler 1 16>;
 
         scroller {
             layers = <1 2>;
@@ -132,7 +132,7 @@
         press-and-hold-time = <500>;
         two-finger-tap;
         three-finger-swipe;
-        three-finger-swipe-threshold-percent = <5>;
+        three-finger-swipe-threshold-percent = <8>;
 
         scroll;
         natural-scroll-x;
