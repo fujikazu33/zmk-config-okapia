@@ -19,7 +19,7 @@
             compatible = "zmk,input-processor-zoom";
             #input-processor-cells = <0>;
             event-code = <INPUT_REL_MISC>;
-            sensitivity = <4>;
+            sensitivity = <8>;
             bindings = <&kp LG(MINUS)>, <&kp LG(KP_PLUS)>;
             track-remainders;
         };
@@ -43,8 +43,8 @@
 
     tps43_listener: tps43_listener {
         compatible = "zmk,input-listener";
-        status = "disabled";
-        device = <&tps43_split>;
+        status = "okay";
+        device = <&tps43>;
         input-processors = <&swipe_button_mapper>,
                            <&zip_xy_scaler 100 100>,
                            <&zip_scroll_scaler 1 20>,
@@ -122,7 +122,7 @@
 
     clock-frequency = <100000>;
 
-     tps43: iqs5xx@74 {
+    tps43: iqs5xx@74 {
         status = "okay";
         compatible = "azoteq,iqs5xx";
         reg = <0x74>;
