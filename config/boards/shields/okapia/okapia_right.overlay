@@ -36,7 +36,7 @@
             compatible = "zmk,input-processor-behaviors";
             #input-processor-cells = <0>;
             codes = <INPUT_BTN_3 INPUT_BTN_4>;
-            bindings = <&kp LG(RBKT) &kp LG(LBKT)>;
+            bindings = <&kp LG(LEFT) &kp LG(RIGHT)>;
         };
     };
 
