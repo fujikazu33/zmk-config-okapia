@@ -46,7 +46,7 @@
             #input-processor-cells = <0>;
             codes = <INPUT_BTN_2>;
             /* 3点タップ(INPUT_BTN_2)=等倍 */
-            bindings = <&mkp MCLK>;
+            bindings = <&mkp MB3>;
         };
     };
 
