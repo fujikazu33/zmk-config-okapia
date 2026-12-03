@@ -38,7 +38,7 @@
         #input-processor-cells = <0>;
         /* BTN_3 と BTN_4 の割り当てを確認・調整 */
         codes = <INPUT_BTN_3 INPUT_BTN_4 INPUT_BTN_5 INPUT_BTN_6>;
-        bindings = <&none>, <&kp LG(N0)>, <&kp LG(LBKT)>, &kp LG(RBKT);
+        bindings = <&none>, <&kp LG(N0)>, <&kp LG(LBKT)>, <&kp LG(RBKT)>;
     };
 
         three_finger_tap_mapper: three_finger_tap_mapper {
