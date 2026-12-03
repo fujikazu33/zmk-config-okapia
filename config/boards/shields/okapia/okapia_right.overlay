@@ -143,7 +143,7 @@
         press-and-hold-time = <250>;
         two-finger-tap;
         three-finger-tap;
-        //three-finger-swipe;
+        three-finger-swipe;
         three-finger-swipe-vertical;
         three-finger-swipe-invert-x;
         three-finger-swipe-invert-y;
