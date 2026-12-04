@@ -62,7 +62,7 @@ manifest:
     - name: zmk-dongle-display
       remote: englmaxi
       revision: main
-    - name: zmk-driver-azoteq-iqs5xx
+    - name: zmk-driver-azoteq-TPS43-custom
       remote: kureyakey
       revision: main
     - name: zmk-input-zoom
