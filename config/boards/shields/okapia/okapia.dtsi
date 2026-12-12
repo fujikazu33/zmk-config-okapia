@@ -149,7 +149,7 @@ trackball_listener: trackball_listener {
         output-ohms = <470000>;
         full-ohms = <(1000000 + 470000)>;
         /* Single AAA cell voltage after scaling the P0.02 / AIN0 divider reading back to pack voltage. */
-        mv-to-pct-thresholds = <900 1000 1100 1160 1220 1280 1340 1400 1460 1530 1600>;
+        mv-to-pct-thresholds = <1038 1076 1114 1152 1190 1228 1340 1266 1304 1342 1380>;
     };
 };
 
