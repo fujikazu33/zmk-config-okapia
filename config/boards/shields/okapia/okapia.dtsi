@@ -144,13 +144,13 @@ trackball_listener: trackball_listener {
     };
 
     vbatt: vbatt {
-        compatible = "zmk,battery-voltage-divider";
-        io-channels = BATTERY_CHANNEL;
-        output-ohms = <470000>;
-        full-ohms = <(1000000 + 470000)>;
-        /* Single AAA cell voltage after scaling the P0.02 / AIN0 divider reading back to pack voltage. */
-        mv-to-pct-thresholds = <1038 1076 1114 1152 1190 1228 1340 1266 1304 1342 1380>;
-    };
+    compatible = "zmk,battery-voltage-divider";
+    io-channels = BATTERY_CHANNEL;
+    output-ohms = <470000>;
+    full-ohms = <(1000000 + 470000)>;
+    /* 1038mV〜1380mV を昇順に整理（1340を正しい位置へ移動） */
+    mv-to-pct-thresholds = <1038 1076 1114 1152 1190 1228 1266 1304 1340 1342 1380>;
+};
 };
 
 &adc {
