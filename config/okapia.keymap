@@ -76,6 +76,13 @@
             ccw-binding = <&kp LA(LG(LEFT_ARROW))>;
             tap-ms = <500>;
         };
+
+         scroll_left_right: scroll_left_right {
+            compatible = "zmk,behavior-sensor-rotate";
+            #sensor-binding-cells = ;
+            bindings = <&msc SCRL_LEFT>, <&msc SCRL_RIGHT>;
+            tap-ms = <20>;
+        };
     };
 
     keymap: keymap {
@@ -92,10 +99,10 @@
             >;
 
             sensor-bindings =
-                <&tab_slide>,
-                <&scroll_up_down>,
-                <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
-        };
+        <&scroll_left_right>,
+        <&scroll_up_down>,
+        <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
+};
 
         layer_1 {
             display-name = "NUM";
