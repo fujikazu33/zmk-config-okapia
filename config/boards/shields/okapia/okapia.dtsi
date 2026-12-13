@@ -149,7 +149,7 @@ trackball_listener: trackball_listener {
     output-ohms = <470000>;
     full-ohms = <(1000000 + 470000)>;
     /* 1038mV〜1380mV を昇順に整理（1340を正しい位置へ移動） */
-    mv-to-pct-thresholds = <1038 1076 1114 1152 1190 1228 1266 1304 1340 1342 1380>;
+    mv-to-pct-thresholds = <519 538 557 576 595 614 633 652 670 671 690>;
 };
 };
 
