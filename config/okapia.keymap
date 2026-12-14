@@ -88,8 +88,7 @@
          scroll_left_right: scroll_left_right {
             compatible = "zmk,behavior-sensor-rotate";
             #sensor-binding-cells = <0>;
-            cw-binding = <&msc SCRL_LEFT>;
-            ccw-binding = <&msc SCRL_RIGHT>;
+            bindings = <&msc SCRL_LEFT>, <&msc SCRL_RIGHT>;
             tap-ms = <20>;
         };
     };
