@@ -80,8 +80,8 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 </g>
 <g class="key keypos-13 " transform="translate(84 128) rotate(0 0 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
-<text class="tap" x="42" y="36">LCTRL</text>
-<text class="hold" x="42" y="53">TAB</text>
+<text class="tap" x="42" y="36">TAB</text>
+<text class="hold" x="42" y="53">LCTRL</text>
 </g>
 <g class="key keypos-14 " transform="translate(168 128) rotate(0 -84 -84)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
