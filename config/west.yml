@@ -1,74 +1,72 @@
-
 manifest:
-  version: 1.2
+version: 1.2
 
-  defaults:
-    remote: cormoran
-    revision: main
+defaults:
+remote: cormoran
+revision: main
 
-  remotes:
-    - name: cormoran
-      url-base: https://github.com/cormoran
-    - name: englmaxi
-      url-base: https://github.com/englmaxi
-    - name: kureyakey
-      url-base: https://github.com/kureyakey
-    - name: beekeeb
-      url-base: https://github.com/beekeeb
+remotes:
+- name: cormoran
+  url-base: https://github.com/cormoran
+- name: englmaxi
+  url-base: https://github.com/englmaxi
+- name: kureyakey
+  url-base: https://github.com/kureyakey
+- name: beekeeb
+  url-base: https://github.com/beekeeb
 
-  projects:
-    - name: zmk-west-commands
-      import: true
-    - name: zmk
-      revision: main+dya
-      clone-depth: 1
-      import:
-        file: app/west.yml
-    - name: zephyr
-      revision: v4.1.0+zmk-fixes+nrf-half-duplex-uart
-      clone-depth: 1
-      import:
-        name-blocklist:
-          - ci-tools
-          - hal_altera
-          - hal_cypress
-          - hal_infineon
-          - hal_microchip
-          - hal_nxp
-          - hal_openisa
-          - hal_xtensa
-          - hal_st
-          - hal_ti
-          - loramac-node
-          - mcuboot
-          - mcumgr
-          - net-tools
-          - openthread
-          - edtt
-          - trusted-firmware-m
-    - name: zmk-module-ble-management
-    - name: zmk-module-battery-history
-    - name: zmk-module-settings-rpc
-    - name: zmk-module-runtime-input-processor
-    - name: zmk-behavior-runtime-sensor-rotate
-    - name: zmk-feature-input-stream
-    - name: zmk-feature-module-physical-layout
-    - name: zmk-feature-custom-settings
-    - name: zmk-feature-runtime-combo
-    - name: zmk-feature-runtime-macro
-    - name: zmk-feature-fast-keymap
-    - name: zmk-feature-watchdog
-    - name: zmk-feature-device-info
-    - name: zmk-dongle-display
-      remote: englmaxi
-      revision: main
-    - name: zmk-driver-azoteq-iqs5xx
-Public
-      remote: kureyakey
-      revision: main
-    - name: zmk-input-zoom
-      remote: beekeeb
-      revision: main
-      
-  self:
-    path: config
+projects:
+- name: zmk-west-commands
+  import: true
+- name: zmk
+  revision: main+dya
+  clone-depth: 1
+  import:
+    file: app/west.yml
+- name: zephyr
+  revision: v4.1.0+zmk-fixes+nrf-half-duplex-uart
+  clone-depth: 1
+  import:
+    name-blocklist:
+      - ci-tools
+      - hal_altera
+      - hal_cypress
+      - hal_infineon
+      - hal_microchip
+      - hal_nxp
+      - hal_openisa
+      - hal_xtensa
+      - hal_st
+      - hal_ti
+      - loramac-node
+      - mcuboot
+      - mcumgr
+      - net-tools
+      - openthread
+      - edtt
+      - trusted-firmware-m
+- name: zmk-module-ble-management
+- name: zmk-module-battery-history
+- name: zmk-module-settings-rpc
+- name: zmk-module-runtime-input-processor
+- name: zmk-behavior-runtime-sensor-rotate
+- name: zmk-feature-input-stream
+- name: zmk-feature-module-physical-layout
+- name: zmk-feature-custom-settings
+- name: zmk-feature-runtime-combo
+- name: zmk-feature-runtime-macro
+- name: zmk-feature-fast-keymap
+- name: zmk-feature-watchdog
+- name: zmk-feature-device-info
+- name: zmk-dongle-display
+  remote: englmaxi
+  revision: main
+- name: zmk-driver-azoteq-iqs5xx
+  remote: kureyakey
+  revision: main
+- name: zmk-input-zoom
+  remote: beekeeb
+  revision: main
+
+self:
+path: config
