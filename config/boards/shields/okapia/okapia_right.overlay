@@ -34,12 +34,12 @@
         };
 
         swipe_button_mapper: swipe_button_mapper {
-        compatible = "zmk,input-processor-behaviors";
-        #input-processor-cells = <0>;
-        /* BTN_3 と BTN_4 の割り当てを確認・調整 */
-        codes = <INPUT_BTN_3 INPUT_BTN_4 INPUT_BTN_5 INPUT_BTN_6>;
-        bindings =  <&kp LG(RBKT)>,<&kp LG(LBKT)>,<&kp LG(N0)>, <&kp LC(UP)>;
-    };
+            compatible = "zmk,input-processor-behaviors";
+            #input-processor-cells = <0>;
+            /* BTN_3 と BTN_4 の割り当てを確認・調整 */
+            codes = <INPUT_BTN_3 INPUT_BTN_4 INPUT_BTN_5 INPUT_BTN_6>;
+            bindings =  <&kp LG(RBKT)>,<&kp LG(LBKT)>,<&kp LG(N0)>, <&kp LC(UP)>;
+        };
 
         three_finger_tap_mapper: three_finger_tap_mapper {
             compatible = "zmk,input-processor-behaviors";
@@ -54,12 +54,12 @@
         compatible = "zmk,input-listener";
         status = "okay";
         device = <&tps43>;
-        input-processors = <&zip_zoom_mapper>,
-                       <&swipe_button_mapper>,
-                       <&three_finger_tap_mapper>,
-                       <&zip_xy_scaler 100 100>,
-                       <&zip_scroll_scaler 2 1>;
-                       /* <&is_touching_processor>; */
+        input-processors = <&mouse_runtime_input_processor>,
+                           <&zip_zoom_mapper>,
+                           <&swipe_button_mapper>,
+                           <&three_finger_tap_mapper>,
+                           <&zip_xy_scaler 100 100>,
+                           <&zip_scroll_scaler 2 1>;
         scroller {
             layers = <1 2>;
             input-processors = <
@@ -185,6 +185,3 @@
         prechargep = <0x22>;
     };
 };
-
-&xiao_serial { status = "disabled"; };
-&uart0 { status = "disabled"; };
