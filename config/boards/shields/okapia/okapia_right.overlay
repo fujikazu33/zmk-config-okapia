@@ -154,7 +154,6 @@
         scroll;
         natural-scroll-y;
         natural-scroll-x;
-        switch-xy;
 
         bottom-beta = <5>;
         stationary-threshold = <5>;
