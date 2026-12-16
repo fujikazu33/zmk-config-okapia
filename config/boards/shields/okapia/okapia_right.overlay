@@ -50,7 +50,7 @@
         };
     };
 
-      tps43_listener: tps43_listener {
+    tps43_listener: tps43_listener {
         compatible = "zmk,input-listener";
         status = "okay";
         device = <&tps43>;
@@ -70,7 +70,7 @@
             >;
         };
     };
-
+};
 
 &kscan0 {
     wakeup-source;
@@ -159,7 +159,6 @@
         bottom-beta = <5>;
         stationary-threshold = <5>;
     };
-
 };
 
 &i2c0 {
