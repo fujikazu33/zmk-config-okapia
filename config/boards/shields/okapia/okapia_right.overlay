@@ -50,7 +50,7 @@
         };
     };
 
-    tps43_listener: tps43_listener {
+      tps43_listener: tps43_listener {
         compatible = "zmk,input-listener";
         status = "okay";
         device = <&tps43>;
@@ -59,7 +59,8 @@
                            <&swipe_button_mapper>,
                            <&three_finger_tap_mapper>,
                            <&zip_xy_scaler 100 100>,
-                           <&zip_scroll_scaler 2 1>;
+                           <&zip_scroll_scaler 2 1>,
+                           <&zip_scroll_transform INPUT_TRANSFORM_Y_INVERT>;
         scroller {
             layers = <1 2>;
             input-processors = <
@@ -69,7 +70,7 @@
             >;
         };
     };
-};
+
 
 &kscan0 {
     wakeup-source;
