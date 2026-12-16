@@ -147,7 +147,7 @@
         three-finger-swipe;
         three-finger-swipe-vertical;
         three-finger-swipe-invert-x;
-        three-finger-swipe-invert-y;
+        /* three-finger-swipe-invert-y;  ← 3本指上下反転のため削除（逆なら復活） */
         three-finger-swipe-threshold-percent = <18>;
 
         zoom;
