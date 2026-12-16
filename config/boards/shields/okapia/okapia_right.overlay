@@ -55,7 +55,6 @@
         status = "okay";
         device = <&tps43>;
         input-processors = <&mouse_runtime_input_processor>,
-                           <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>,
                            <&zip_zoom_mapper>,
                            <&swipe_button_mapper>,
                            <&three_finger_tap_mapper>,
