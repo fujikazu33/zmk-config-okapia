@@ -55,6 +55,7 @@
         status = "okay";
         device = <&tps43>;
         input-processors = <&mouse_runtime_input_processor>,
+                           <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>,
                            <&zip_zoom_mapper>,
                            <&swipe_button_mapper>,
                            <&three_finger_tap_mapper>,
@@ -65,7 +66,7 @@
             input-processors = <
                 &zip_xy_to_scroll_mapper
                 &zip_scroll_scaler 2 1
-                &zip_scroll_transform INPUT_TRANSFORM_X_INVERT
+                &zip_scroll_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)
             >;
         };
     };
@@ -146,12 +147,14 @@
         three-finger-swipe;
         three-finger-swipe-vertical;
         three-finger-swipe-invert-x;
+        /* 3本指スワイプの上下が逆なら下の行を削る */
         three-finger-swipe-invert-y;
         three-finger-swipe-threshold-percent = <18>;
 
         zoom;
         zoom-sensitivity = <100>;
         scroll;
+        /* スクロールの上下が逆なら natural-scroll-y の有無を切り替える */
         natural-scroll-y;
         natural-scroll-x;
 
@@ -179,6 +182,7 @@
         multiplex-ratio = <31>;
         com-sequential;
         segment-remap;
+        /* OLED の表示上下が逆なら com-invdir を外す */
         com-invdir;
         inversion-on;
         prechargep = <0x22>;
