@@ -146,20 +146,19 @@
         three-finger-swipe;
         three-finger-swipe-vertical;
         three-finger-swipe-invert-x;
-        /* 3本指スワイプの上下が逆なら下の行を削る */
         three-finger-swipe-invert-y;
         three-finger-swipe-threshold-percent = <18>;
 
         zoom;
         zoom-sensitivity = <100>;
         scroll;
-        /* スクロールの上下が逆なら natural-scroll-y の有無を切り替える */
-        natural-scroll-y;
+        /* natural-scroll-y;  ← スクロール上下反転のため外す（逆なら復活） */
         natural-scroll-x;
 
         bottom-beta = <5>;
         stationary-threshold = <5>;
     };
+
 };
 
 &i2c0 {
