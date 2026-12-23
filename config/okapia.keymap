@@ -157,10 +157,10 @@
         layer_3 {
             display-name = "PAD";
             bindings = <
-&trans     &trans  &trans  &trans  &trans  &trans  &trans            &kp COMMA       &kp EQUAL       &kp UP_ARROW     &kp N7     &kp N8  &kp N9
-&trans     &trans  &trans  &trans  &trans  &trans  &trans            &kp ASTERISK    &kp LEFT        &kp DOWN         &kp RIGHT  &kp N5  &kp N6
-&trans     &trans  &trans  &trans  &trans  &trans  &trans            &kp PERIOD      &kp UP_ARROW    &kp N0           &kp N1     &kp N2  &kp N3
-           &trans  &trans  &trans  &trans  &trans  &trans            &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW
+&trans     &trans  &trans  &trans  &trans  &trans  &trans            &kp COMMA       &kp LC(UP_ARROW)  &kp UP_ARROW     &kp N7     &kp N8  &kp N9
+&trans     &trans  &trans  &trans  &trans  &trans  &trans            &kp ASTERISK    &kp LEFT          &kp DOWN         &kp RIGHT  &kp N5  &kp N6
+&trans     &trans  &trans  &trans  &trans  &trans  &trans            &kp PERIOD      &kp UP_ARROW      &kp N0           &kp N1     &kp N2  &kp N3
+           &trans  &trans  &trans  &trans  &trans  &trans            &kp LEFT_ARROW  &kp DOWN_ARROW    &kp RIGHT_ARROW
 &kp ENTER
             >;
 
