@@ -1,5 +1,4 @@
 #include <dt-bindings/zmk/matrix_transform.h>
-#include <dt-bindings/zmk/keys.h>
 #include <input/processors.dtsi>
 #include <dt-bindings/zmk/input_transform.h>
 #include <zephyr/dt-bindings/input/input-event-codes.h>
@@ -18,8 +17,10 @@
         compatible = "zmk,input-processor-gesture";
         processor-label = "tbgest";
         // Direction order: up, down, left, right (Conductor mapping).
-        bindings = <&kp LC(DOWN_ARROW)>, <&kp LC(UP_ARROW)>,
-                   <&kp LC(RIGHT_ARROW)>, <&kp LC(LEFT_ARROW)>;
+        // Explicit ZMK HID keycodes (LC(DOWN), LC(UP), LC(RIGHT), LC(LEFT))
+        // avoid the RC macro collision between keys.h and matrix_transform.h.
+        bindings = <&kp 0x01070051>, <&kp 0x01070052>,
+                   <&kp 0x0107004F>, <&kp 0x01070050>;
         threshold = <100>;
         reset-ms = <150>;
         cooldown-ms = <200>;
