@@ -107,6 +107,12 @@
             key-positions = <20 21>;
             layers = <0 6>;
         };
+
+        yu_gesture {
+            bindings = <&mo 7>;
+            key-positions = <7 8>;
+            layers = <0 6>;
+        };
     };
 
     keymap {
@@ -216,6 +222,22 @@
 &trans     &trans  &trans  &trans  &trans  &trans  &trans            &trans    &trans    &trans  &trans  &trans  &trans
            &trans  &trans  &trans  &trans  &trans  &trans            &trans    &trans    &trans
 &kp ENTER
+            >;
+
+            sensor-bindings =
+                <&tab_slide>,
+                <&scroll_up_down>,
+                <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
+        };
+
+        layer_7 {
+            display-name = "GEST";
+            bindings = <
+&trans     &trans  &trans  &trans  &trans  &trans  &trans            &trans  &trans  &trans  &trans  &trans  &trans
+&trans     &trans  &trans  &trans  &trans  &trans  &trans            &trans  &trans  &trans  &trans  &trans  &trans
+&trans     &trans  &trans  &trans  &trans  &trans  &trans            &trans  &trans  &trans  &trans  &trans  &trans
+           &trans  &trans  &trans  &trans  &trans  &trans            &trans  &trans  &trans
+&trans
             >;
 
             sensor-bindings =
