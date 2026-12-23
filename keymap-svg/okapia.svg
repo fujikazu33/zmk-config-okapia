@@ -206,7 +206,7 @@ svg.physical-layout { font-family: ui-monospace, SFMono-Regular, Consolas, monos
 </g>
 <g class="key keypos-43 " transform="translate(504 296) rotate(0 -420 -252)">
 <rect x="0" y="0" width="84" height="84" rx="6" ry="6"/>
-<text class="tap" x="42" y="36"><tspan x="42" y="30.5">KP</tspan><tspan x="42" y="41.5">MINUS</tspan></text>
+<text class="tap" x="42" y="36">-</text>
 <text class="hold" x="42" y="53">LT 2</text>
 </g>
 <g class="key keypos-44 " transform="translate(840 296) rotate(0 -504 -252)">
