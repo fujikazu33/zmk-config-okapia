@@ -101,6 +101,12 @@
             bindings = <&kp QUESTION>;
             key-positions = <35 36>;
         };
+
+        hj_scroll {
+            bindings = <&mo 5>;
+            key-positions = <20 21>;
+            layers = <0 6>;
+        };
     };
 
     keymap {
@@ -141,10 +147,10 @@
         layer_2 {
             display-name = "SYM";
             bindings = <
-&trans     &trans  &trans  &trans  &trans  &trans  &trans            &trans        &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp PLUS      &kp MINUS
-&trans     &trans  &trans  &trans  &trans  &trans  &trans            &trans        &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &kp ASTERISK  &kp SLASH
-&trans     &trans  &trans  &trans  &trans  &trans  &trans            &kp NUMBER_0  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp EQUAL     &kp PERIOD
-           &trans  &trans  &trans  &trans  &trans  &trans            &kp PERIOD    &kp NUMBER_0  &kp PERIOD
+&kp F1     &kp F2   &kp F3   &kp F4   &kp F5   &kp F6   &trans            &trans        &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp PLUS      &kp MINUS
+&kp F7     &kp F8   &kp F9   &kp F10  &kp F11  &kp F12  &trans            &trans        &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &kp ASTERISK  &kp SLASH
+&kp F13    &kp F14  &kp F15  &kp F16  &kp F17  &kp F18  &trans            &kp NUMBER_0  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp EQUAL     &kp PERIOD
+           &trans   &trans   &kp F19  &kp F20  &trans   &trans            &kp PERIOD    &kp NUMBER_0  &kp PERIOD
 &kp ENTER
             >;
 
