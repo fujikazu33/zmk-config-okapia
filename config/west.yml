@@ -62,8 +62,8 @@ manifest:
       remote: englmaxi
       revision: main
     - name: zmk-driver-azoteq-iqs5xx
-      remote: kureyakey
-      revision: main
+      url: https://github.com/fujikazu33/zmk-driver-azoteq-iqs5xx
+      revision: 34abdb34e4cefbe99aa3a87a24122d6faaad4727
     - name: zmk-input-zoom
       remote: beekeeb
       revision: main
