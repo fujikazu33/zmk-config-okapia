@@ -61,9 +61,10 @@
                            <&swipe_button_mapper>,
                            <&three_finger_tap_mapper>,
                            <&zip_xy_scaler 100 100>,
-                           <&zip_scroll_scaler 2 1>,
+                           <&zip_scroll_scaler 1 1>,
                            <&zip_scroll_transform INPUT_TRANSFORM_Y_INVERT>,
-                           <&zip_scroll_transform INPUT_TRANSFORM_XY_SWAP>;
+                           <&zip_scroll_transform INPUT_TRANSFORM_XY_SWAP>,
+                           <&scroll_runtime_input_processor>;
         scroller {
             layers = <1 2>;
             input-processors = <
