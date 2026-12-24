@@ -56,12 +56,14 @@
         device = <&tps43>;
         input-processors = <&mouse_runtime_input_processor>,
                            <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>,
+                           <&zip_xy_transform (INPUT_TRANSFORM_XY_SWAP | INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>,
                            <&zip_zoom_mapper>,
                            <&swipe_button_mapper>,
                            <&three_finger_tap_mapper>,
                            <&zip_xy_scaler 100 100>,
                            <&zip_scroll_scaler 2 1>,
-                           <&zip_scroll_transform INPUT_TRANSFORM_Y_INVERT>;
+                           <&zip_scroll_transform INPUT_TRANSFORM_Y_INVERT>,
+                           <&zip_scroll_transform INPUT_TRANSFORM_XY_SWAP>;
         scroller {
             layers = <1 2>;
             input-processors = <
