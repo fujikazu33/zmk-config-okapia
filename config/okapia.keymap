@@ -65,6 +65,29 @@
 #define ZMK_POINTING_DEFAULT_SCRL_VAL 80
 
 / {
+    combos {
+        compatible = "zmk,combos";
+
+        left_click {
+            bindings = <&mkp MB1>;
+            key-positions = <13 14>;
+            layers = <0 6>;
+            timeout-ms = <40>;
+        };
+
+        right_click {
+            bindings = <&mkp MB2>;
+            key-positions = <14 15>;
+            layers = <0 6>;
+            timeout-ms = <40>;
+        };
+
+        question {
+            bindings = <&kp QUESTION>;
+            key-positions = <35 36>;
+        };
+    };
+
     behaviors {
         scroll_up_down: behavior_sensor_rotate_mouse_wheel_up_down {
             compatible = "zmk,behavior-runtime-sensor-rotate";
