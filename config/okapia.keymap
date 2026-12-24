@@ -20,6 +20,9 @@
 };
 
 &scroll_runtime_input_processor {
+    processor-label = "padscroll";
+    scale-multiplier = <1>;
+    scale-divisor = <1>;
     inertia-enabled;
     inertia-threshold = <8>;
     inertia-interval-ms = <20>;
