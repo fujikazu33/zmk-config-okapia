@@ -36,9 +36,9 @@
         swipe_button_mapper: swipe_button_mapper {
             compatible = "zmk,input-processor-behaviors";
             #input-processor-cells = <0>;
-            /* BTN_3 と BTN_4 の割り当てを確認・調整 */
-            codes = <INPUT_BTN_3 INPUT_BTN_4 INPUT_BTN_5 INPUT_BTN_6>;
-            bindings =  <&kp LG(RBKT)>,<&kp LG(LBKT)>,<&kp LG(N0)>, <&kp LC(UP)>;
+            /* Two-finger browser actions; three-finger macOS gestures in physical directions. */
+            codes = <INPUT_BTN_3 INPUT_BTN_4 INPUT_BTN_5 INPUT_BTN_6 INPUT_BTN_7 INPUT_BTN_8>;
+            bindings = <&kp LG(RBKT)>, <&kp LG(LBKT)>, <&kp LC(RIGHT_ARROW)>, <&kp LC(LEFT_ARROW)>, <&kp LC(UP_ARROW)>, <&kp LC(DOWN_ARROW)>;
         };
 
         three_finger_tap_mapper: three_finger_tap_mapper {
@@ -152,7 +152,7 @@
         three-finger-swipe-vertical;
         three-finger-swipe-invert-x;
         /* three-finger-swipe-invert-y;  ← 3本指上下反転のため削除（逆なら復活） */
-        three-finger-swipe-threshold-percent = <18>;
+        three-finger-swipe-threshold-percent = <12>;
 
         zoom;
         zoom-sensitivity = <100>;
